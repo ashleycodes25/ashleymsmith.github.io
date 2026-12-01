@@ -24,7 +24,10 @@
             <button type="button" class="site-nav__link is-active" data-target="home" aria-current="page">Home</button>
           </li>
           <li>
-            <button type="button" class="site-nav__link" data-target="projects">My Projects</button>
+            <button type="button" class="site-nav__link" data-target="projects">Project Management</button>
+          </li>
+          <li>
+            <button type="button" class="site-nav__link" data-target="controls">Controls</button>
           </li>
           <li>
             <button type="button" class="site-nav__link" data-target="contact">Contact Me</button>
@@ -71,7 +74,8 @@
             and storytelling to be a leader in the themed entertainment industry.
           </p>
           <div class="about__actions">
-            <a class="button button--primary" href="#projects" data-target="projects">View my projects</a>
+            <a class="button button--primary" href="#projects" data-target="projects">Project Management Projects</a>
+            <a class="button button--primary" href="#controls" data-target="controls">Controls Projects</a>
             <a class="button button--secondary" href="Ashley M. Smith - Resume.pdf" download>Download resume</a>
           </div>
         </div>
@@ -100,10 +104,10 @@
 
     </section>
 
-    <!-- ============ PROJECTS PANEL ============ -->
+    <!-- ============ PROJECT MANAGEMENT PANEL ============ -->
     <section id="projects" class="panel" data-panel="projects" aria-labelledby="projects-heading" hidden>
 
-      <h2 id="projects-heading" class="panel__heading">My Projects</h2>
+      <h2 id="projects-heading" class="panel__heading">Project Management</h2>
 
       <ul class="project-grid">
         <li class="project-card">
@@ -121,23 +125,6 @@
           </h3>
           <p class="project-card__desc">Served as Co-Puzzle Development Team Lead and on the Operations and Story teams to bring a themed point-based escape room to life at UT Austin.</p>
           <a class="project-card__link" href="#project-1" data-target="project-1" data-nav="projects">View project details</a>
-        </li>
-
-        <li class="project-card">
-          <a class="project-card__frame" href="#project-2" data-target="project-2" data-nav="projects" aria-label="View details for Project title two">
-            <img
-              class="project-card__image"
-              src="Gate_Cover.PNG"
-              alt="Placeholder image for Project Two — replace with real project photo"
-              width="640"
-              height="480"
-              loading="lazy">
-          </a>
-          <h3 class="project-card__title">
-            <a class="project-card__title-link" href="#project-2" data-target="project-2" data-nav="projects">Ride Gate Controls System</a>
-          </h3>
-          <p class="project-card__desc">I worked with a team to develop mechanical, electrical, and software systems that worked together to make a functioning gate system for an attraction. Served as Team Lead for the software system.</p>
-          <a class="project-card__link" href="#project-2" data-target="project-2" data-nav="projects">View project details</a>
         </li>
 
         <li class="project-card">
@@ -160,10 +147,53 @@
 
     </section>
 
+    <!-- ============ CONTROLS PANEL ============ -->
+    <section id="controls" class="panel" data-panel="controls" aria-labelledby="controls-heading" hidden>
+
+      <h2 id="controls-heading" class="panel__heading">Controls</h2>
+
+      <ul class="project-grid">
+        <li class="project-card">
+          <a class="project-card__frame" href="#project-2" data-target="project-2" data-nav="controls" aria-label="View details for Project title two">
+            <img
+              class="project-card__image"
+              src="Gate_Cover.PNG"
+              alt="Placeholder image for Project Two — replace with real project photo"
+              width="640"
+              height="480"
+              loading="lazy">
+          </a>
+          <h3 class="project-card__title">
+            <a class="project-card__title-link" href="#project-2" data-target="project-2" data-nav="controls">Ride Gate Controls System</a>
+          </h3>
+          <p class="project-card__desc">I worked with a team to develop mechanical, electrical, and software systems that worked together to make a functioning gate system for an attraction. Served as Team Lead for the software system.</p>
+          <a class="project-card__link" href="#project-2" data-target="project-2" data-nav="controls">View project details</a>
+        </li>
+
+        <li class="project-card">
+          <a class="project-card__frame" href="#project-4" data-target="project-4" data-nav="controls" aria-label="View details for Interactive Candy Bowl for Disney Programs">
+            <img
+              class="project-card__image"
+              src="Candy_Bowl_Cover.jpg"
+              alt="Placeholder image for Interactive Candy Bowl for Disney Programs — replace with real project photo"
+              width="640"
+              height="480"
+              loading="lazy">
+          </a>
+          <h3 class="project-card__title">
+            <a class="project-card__title-link" href="#project-4" data-target="project-4" data-nav="controls">Interactive Candy Bowl for Disney Programs</a>
+          </h3>
+          <p class="project-card__desc">This is a filler sentence describing the Interactive Candy Bowl project. Replace it with a short summary of what you built and your role.</p>
+          <a class="project-card__link" href="#project-4" data-target="project-4" data-nav="controls">View project details</a>
+        </li>
+      </ul>
+
+    </section>
+
     <!-- ============ PROJECT DETAIL PANELS ============ -->
     <section id="project-1" class="panel" data-panel="project-1" aria-labelledby="project-1-heading" hidden>
       <p style="margin-bottom: var(--space-md);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to Project Management</a>
       </p>
       <p class="eyebrow">Project Details</p>
       <h2 id="project-1-heading" class="panel__heading">TxTPED Themed Escape Room - Who Wants To Be A Time Traveler?</h2>
@@ -239,13 +269,13 @@
       </ul>
 
       <p style="margin-top: var(--space-lg);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to Project Management</a>
       </p>
     </section>
 
     <section id="project-2" class="panel" data-panel="project-2" aria-labelledby="project-2-heading" hidden>
       <p style="margin-bottom: var(--space-md);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#controls" data-target="controls">&larr; Back to Controls</a>
       </p>
       <p class="eyebrow">Project Details</p>
       <h2 id="project-2-heading" class="panel__heading">Ride Gate Controls System</h2>
@@ -307,13 +337,13 @@
       </ul>
 
       <p style="margin-top: var(--space-lg);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#controls" data-target="controls">&larr; Back to Controls</a>
       </p>
     </section>
 
     <section id="project-3" class="panel" data-panel="project-3" aria-labelledby="project-3-heading" hidden>
       <p style="margin-bottom: var(--space-md);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to Project Management</a>
       </p>
       <p class="eyebrow">Project Details</p>
       <h2 id="project-3-heading" class="panel__heading">Swamp Thrills Attraction Design Competition</h2>
@@ -385,7 +415,66 @@
       </ul>
 
       <p style="margin-top: var(--space-lg);">
-        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to My Projects</a>
+        <a class="button button--secondary" href="#projects" data-target="projects">&larr; Back to Project Management</a>
+      </p>
+    </section>
+
+    <section id="project-4" class="panel" data-panel="project-4" aria-labelledby="project-4-heading" hidden>
+      <p style="margin-bottom: var(--space-md);">
+        <a class="button button--secondary" href="#controls" data-target="controls">&larr; Back to Controls</a>
+      </p>
+      <p class="eyebrow">Project Details</p>
+      <h2 id="project-4-heading" class="panel__heading">Interactive Candy Bowl for Disney Programs</h2>
+      <p class="panel__intro">
+        This is a filler sentence introducing the Interactive Candy Bowl project. Replace it with an overview of the project, including when it took place and what the goal was.
+      </p>
+      <p class="panel__intro">
+        This is a second filler paragraph. Use it to describe your process, the systems you designed, and how the controls worked.
+      </p>
+      <p class="panel__intro">
+        Links: <a href="#" target="_blank" rel="noopener noreferrer"> Filler Link </a> </p>
+
+      <div class="divider" role="presentation">
+        <span class="divider__label">Skills Used</span>
+      </div>
+
+      <div class="skills">
+        <ul class="skills__list">
+          <li class="skill-tag">Filler Skill One</li>
+          <li class="skill-tag">Filler Skill Two</li>
+          <li class="skill-tag">Filler Skill Three</li>
+        </ul>
+      </div>
+
+      <ul class="media-grid media-grid--gallery">
+        <li class="media-grid__item">
+          <div class="media-grid__frame">
+            <img
+              class="media-grid__image"
+              src="Candy_Bowl_1.jpg"
+              alt="Placeholder detail image for Interactive Candy Bowl — replace with real project photo"
+              width="640"
+              height="480"
+              loading="lazy">
+          </div>
+          <p class="media-grid__caption">This is a filler caption. Replace it with a description of this image.</p>
+        </li>
+        <li class="media-grid__item">
+          <div class="media-grid__frame">
+            <img
+              class="media-grid__image"
+              src="Candy_Bowl_2.jpg"
+              alt="Placeholder detail image for Interactive Candy Bowl — replace with real project photo"
+              width="640"
+              height="480"
+              loading="lazy">
+          </div>
+          <p class="media-grid__caption">This is a filler caption. Replace it with a description of this image.</p>
+        </li>
+      </ul>
+
+      <p style="margin-top: var(--space-lg);">
+        <a class="button button--secondary" href="#controls" data-target="controls">&larr; Back to Controls</a>
       </p>
     </section>
 
