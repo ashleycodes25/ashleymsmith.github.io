@@ -6,15 +6,20 @@
 
 /* ---------- 1. CUSTOM PROPERTIES (edit these to re-theme the site) ---------- */
 :root {
-  /* Color palette */
-  --color-bg: #FAFAF8;            /* page background — warm paper white */
-  --color-surface: #FFFFFF;       /* cards, header, footer surfaces */
-  --color-ink: #1B1C22;           /* primary text */
-  --color-ink-muted: #5B5C66;     /* secondary / supporting text */
-  --color-line: #DADAD9;          /* hairlines, dividers, blueprint grid */
+  color-scheme: dark;
+
+  /* Color palette (DARK MODE) */
+  --color-bg: #121317;            /* page background — near-black */
+  --color-surface: #1B1C22;       /* cards, header surfaces */
+  --color-ink: #F2F2EE;           /* primary text */
+  --color-ink-muted: #A9AAB5;     /* secondary / supporting text */
+  --color-line: #3A3B45;          /* hairlines, dividers, blueprint grid */
   --color-pink: #E22C77;          /* primary accent — your favorite color */
   --color-pink-dark: #B31F5D;     /* pink hover / pressed state */
-  --color-pink-tint: #FCE4EE;     /* light pink fills / badges */
+  --color-pink-tint: #3A1526;     /* dark pink fills / badges */
+  --color-pink-text: #F2639F;     /* lighter pink for small text on dark backgrounds */
+  --color-pink-text-hover: #FF8DBB; /* hover state for pink text */
+  --color-footer: #0A0A0D;        /* footer background */
 
   /* Fonts */
   --font-display: "Bebas Neue", "Arial Narrow", sans-serif; /* marquee-style headings */
@@ -125,7 +130,7 @@ button:focus-visible {
   font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-pink);
+  color: var(--color-pink-text);
   margin: 0 0 var(--space-2xs);
 }
 
@@ -229,15 +234,15 @@ main {
 }
 
 .panel__intro a {
-  color: var(--color-pink);
+  color: var(--color-pink-text);
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: border-color var(--transition-fast), color var(--transition-fast);
 }
 
 .panel__intro a:hover {
-  color: var(--color-pink-dark);
-  border-color: var(--color-pink-dark);
+  color: var(--color-pink-text-hover);
+  border-color: var(--color-pink-text-hover);
 }
 
 /* ---------- 5. HOME / HERO ---------- */
@@ -383,7 +388,7 @@ main {
 
 .button--secondary:hover {
   background-color: var(--color-ink);
-  color: var(--color-surface);
+  color: var(--color-bg);
 }
 
 /* ---------- 8. PROJECTS GRID ---------- */
@@ -454,7 +459,7 @@ main {
 }
 
 .project-card__title-link:hover {
-  color: var(--color-pink);
+  color: var(--color-pink-text);
 }
 
 .project-card__desc {
@@ -469,13 +474,13 @@ main {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
-  color: var(--color-pink);
+  color: var(--color-pink-text);
   border-bottom: 1px solid transparent;
   transition: border-color var(--transition-fast);
 }
 
 .project-card__link:hover {
-  border-color: var(--color-pink);
+  border-color: var(--color-pink-text);
 }
 
 /* ---------- 9. CONTACT PANEL ---------- */
@@ -530,15 +535,16 @@ main {
 }
 
 .contact-card__value:hover {
-  color: var(--color-pink);
-  border-color: var(--color-pink);
+  color: var(--color-pink-text);
+  border-color: var(--color-pink-text);
 }
 
 /* ---------- 10. FOOTER ---------- */
 .site-footer {
-  background-color: var(--color-ink);
-  color: var(--color-bg);
+  background-color: var(--color-footer);
+  color: var(--color-ink);
   padding: var(--space-lg) var(--space-sm) var(--space-md);
+  border-top: var(--border-thin);
 }
 
 .site-footer__inner {
@@ -574,15 +580,15 @@ main {
 
 .site-footer__value {
   text-decoration: none;
-  color: var(--color-bg);
+  color: var(--color-ink);
   width: fit-content;
   border-bottom: 1px solid transparent;
   transition: border-color var(--transition-fast), color var(--transition-fast);
 }
 
 .site-footer__value:hover {
-  color: var(--color-pink);
-  border-color: var(--color-pink);
+  color: var(--color-pink-text);
+  border-color: var(--color-pink-text);
 }
 
 .social-list {
@@ -745,17 +751,176 @@ main {
   padding: 4px;
   background-color: #fff;
   border-radius: 50%;
-  box-shadow: 0 1px 4px rgba(27, 28, 34, 0.3);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
   pointer-events: none;
 }
 
 .more-about-toggle__cursor svg {
   width: 100%;
   height: 100%;
-  color: var(--color-ink);
+  color: #1B1C22;
 }
 
-/* ---------- 14. RESPONSIVE ADJUSTMENTS ---------- */
+/* ---------- 14. PROJECT SECTIONS (image + text rows, links, video) ---------- */
+.project-section {
+  margin-bottom: var(--space-xl);
+}
+
+.project-section__heading {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.02em;
+  padding-bottom: var(--space-3xs);
+  border-bottom: 2px solid var(--color-pink);
+  margin-bottom: var(--space-md);
+}
+
+/* Image box on the left, text on the right */
+.feature-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 320px) 1fr;
+  gap: var(--space-lg);
+  align-items: start;
+  margin-bottom: var(--space-lg);
+}
+
+.feature-row:last-child {
+  margin-bottom: 0;
+}
+
+.feature-row__frame {
+  position: relative;
+  margin: 0;
+  padding: var(--space-2xs);
+}
+
+.feature-row__frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-line);
+  pointer-events: none;
+}
+
+.feature-row__frame::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-bottom: 2px solid var(--color-pink);
+  border-right: 2px solid var(--color-pink);
+}
+
+.feature-row__image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  position: relative;
+}
+
+.feature-row__text {
+  color: var(--color-ink-muted);
+}
+
+/* "Link 1:" / "Link 2:" list */
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.link-list__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs);
+}
+
+.link-list__label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.link-list__link {
+  color: var(--color-pink-text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  overflow-wrap: anywhere;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.link-list__link:hover {
+  color: var(--color-pink-text-hover);
+  border-color: var(--color-pink-text-hover);
+}
+
+/* Embedded video area (16:9) */
+.video-embed {
+  position: relative;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  padding: var(--space-2xs);
+}
+
+.video-embed::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-line);
+  pointer-events: none;
+}
+
+.video-embed::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-bottom: 2px solid var(--color-pink);
+  border-right: 2px solid var(--color-pink);
+}
+
+.video-embed iframe,
+.video-embed video {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-embed__placeholder {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2xs);
+  width: 100%;
+  height: 100%;
+  border: 1px dashed var(--color-line);
+  color: var(--color-ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.video-embed__placeholder svg {
+  width: 40px;
+  height: 40px;
+  color: var(--color-pink);
+}
+
+/* ---------- 15. RESPONSIVE ADJUSTMENTS ---------- */
 @media (max-width: 640px) {
   .about {
     grid-template-columns: 1fr;
@@ -764,6 +929,14 @@ main {
   .about__photo-frame {
     max-width: 220px;
     margin-inline: auto;
+  }
+
+  .feature-row {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-row__frame {
+    max-width: 280px;
   }
 
   .site-footer__inner {
