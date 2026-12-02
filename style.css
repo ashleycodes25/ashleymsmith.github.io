@@ -825,7 +825,7 @@ main {
 .feature-row__text {
   color: var(--color-ink-muted);
   min-width: 0;
-  font-size: 2.5rem;
+  font-size: 2rem;
 }
  
 /* "Link 1:" / "Link 2:" list */
