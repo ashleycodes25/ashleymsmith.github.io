@@ -769,7 +769,7 @@ main {
 .project-section__heading {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 2rem;
   letter-spacing: 0.02em;
   padding-bottom: var(--space-3xs);
   border-bottom: 2px solid var(--color-pink);
@@ -825,7 +825,7 @@ main {
 .feature-row__text {
   color: var(--color-ink-muted);
   min-width: 0;
-  font-size: 1.8rem;
+  font-size: 1.5rem;
 }
  
 /* "Link 1:" / "Link 2:" list */
