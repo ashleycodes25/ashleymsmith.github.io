@@ -816,6 +816,7 @@ main {
  
 .feature-row__image {
   width: 100%;
+  height: auto;
   aspect-ratio: 1 / 1;   /* CHANGED: perfectly square box */
   object-fit: cover;     /* CHANGED: photo fills the whole square (edges may be cropped). Use "contain" to show the full photo with empty space instead. */
   position: relative;
