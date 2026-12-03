@@ -960,3 +960,10 @@ main {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Larger image boxes for the "My Role" section (still square) */
+@media (min-width: 641px) {
+  .project-section--large .feature-row {
+    grid-template-columns: 340px 1fr;
+  }
+}
